@@ -1,7 +1,7 @@
 # **Exercice 1 Troubleshooting WEB**
 
 * Auteur(s) : Schraepen Baptiste
-* Date : 13/12/2025
+* Date : 09/12/2026
 * Usage des IAGs : Oui, pour corriger les potentielles erreurs grammaticales et d’orthographe (Chatgpt).
 ## **1. Bug Report**
 > L'entreprise Woodytoys vous contacte car son serveur web semble capricieux depuis la dernière maintenance, effectuée par un stagiaire.  Le serveur gère deux sites : le site www.woodytoys.lab et le site blog.woodytoys.lab.  Actuellement, l'adresse blog.woodytoys.lab affiche le site web principal au lieu du blog lui-même!
