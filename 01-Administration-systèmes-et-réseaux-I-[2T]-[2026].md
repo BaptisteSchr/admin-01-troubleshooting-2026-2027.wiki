@@ -1,4 +1,4 @@
-# **Exercice 1 Troubleshooting WEB**
+# **Exercice 1 Troubleshooting 3 WEB**
 
 * Auteur(s) : Schraepen Baptiste
 * Date : 09/12/2026
@@ -36,7 +36,7 @@ L’URL blog.woodytoys.lab devrait afficher une page spécifique, distincte de c
 ***
 
 
-## **2. Analyse des symptômes**
+## **2. Collecte des symptômes**
 
 ### **Outil utilisé** : **`ip a`**
 
